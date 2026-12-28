@@ -1,1 +1,5 @@
-
+$env:ORACLE_USER="migration_user"
+$env:ORACLE_PASSWORD="your_password"
+$env:ORACLE_DSN="hostname:1521/service_name"
+$env:ORACLE_SCHEMA="HR"
+$env:ORACLE_METADATA_OUTPUT="oracle_schema_metadata.json"
